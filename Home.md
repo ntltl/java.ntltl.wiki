@@ -9,6 +9,14 @@ Welcome to the java.ntltl wiki!
 * [How to Write an Equality Method in Java](https://www.artima.com/lejava/articles/equality.html)
 * [Java's built-in logging](http://tutorials.jenkov.com/java-logging/index.html)
 
+### JDK Tool Specifications
+
+* [javap](https://docs.oracle.com/en/java/javase/14/docs/specs/man/javap.html)
+* [jps](https://docs.oracle.com/en/java/javase/14/docs/specs/man/jps.html)
+* [jstat](https://docs.oracle.com/en/java/javase/14/docs/specs/man/jstat.html)
+* [jstatd](https://docs.oracle.com/en/java/javase/14/docs/specs/man/jstatd.html)
+* [[more]](https://docs.oracle.com/en/java/javase/14/docs/specs/man/index.html)
+
 #### Advanced
 
 * [Java Generics FAQs](http://www.angelikalanger.com/GenericsFAQ/JavaGenericsFAQ.html)
