@@ -49,3 +49,4 @@ Welcome to the java.ntltl wiki!
 * [Spring Boot Annotations](https://howtodoinjava.com/spring-boot2/spring-boot-annotations/)
 * [kdoc-api](https://docs.spring.io/spring-framework/docs/current/kdoc-api/spring-framework/)
 * [Exception Handling in Spring MVC](https://spring.io/blog/2013/11/01/exception-handling-in-spring-mvc)
+* [Spring DI Patterns: The Good, The Bad, and The Ugly](https://dzone.com/articles/spring-di-patterns-the-good-the-bad-and-the-ugly)
